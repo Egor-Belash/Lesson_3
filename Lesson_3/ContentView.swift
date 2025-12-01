@@ -34,7 +34,14 @@ struct ContentView: View {
             Image(systemName: "globe")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Bonjour le Monde!")
+            Text("Bonjour, le Monde!")
+        }
+        .padding()
+        VStack {
+            Image(systemName: "globe")
+                .imageScale(.large)
+                .foregroundStyle(.tint)
+            Text("¡Hola, Mundo!")
         }
         .padding()
     }
